@@ -82,24 +82,36 @@ C:\Users\<you>\AppData\Local\KOC Mod Editor
 
 ## Editing a texture (the colours / look)
 
-1. Select a texture (for example a ball) — it shows in the preview.
+1. Select a texture (for example a **taunt icon**) — it shows in the preview.
 2. Use the editing tools to **recolour / repaint** it, or **replace** it with your own image.
-3. Click **Save / Add to my mods**: the change goes into **MY MODS** (it is not in the game yet).
-4. When you're happy, **apply** your mods to the game. Start *Knockout City* and enjoy the new look.
+3. Click **SAVE AS MY MOD**: the change goes into **MY MODS** (it is not in the game yet).
+4. When you're happy, click **APPLY MODS TO THE GAME**. Start *Knockout City* and enjoy the new look.
 
 Every original file is backed up automatically the first time you change it, so **RESTORE ORIGINAL
 GAME** can always bring it back.
 
-![A texture open in the editor: the Original / My mod tabs, REPLACE WITH PNG and TEXTURE STUDIO buttons, and APPLY MODS / RESTORE ORIGINAL at the bottom.](docs/img/03-edit.png)
+![A taunt icon open in the editor: the Original / My mod tabs, the REPLACE WITH PNG and TEXTURE STUDIO buttons, the Related files panel, and APPLY MODS / RESTORE ORIGINAL at the bottom.](docs/img/03-edit.png)
 
 Click **TEXTURE STUDIO…** to recolour and repaint with sliders (Hue, Saturation, Brightness,
-Contrast, Tint), swap individual colours, or add text and images on top:
+Contrast, Tint), swap individual colours, or add text and images on top. The preview updates
+**live** as you change things, so you see the result before you save it:
 
-![The Texture Studio with the colour, image/text, brush and external tabs and the colour sliders.](docs/img/04-studio.png)
+![The Texture Studio open on a taunt icon, showing the colour sliders and the "Replace a colour" tool.](docs/img/04-studio.png)
 
-The preview updates **live** as you drag the sliders, so you can see the result before you save it:
+### Editing in your own image program (Paint.NET, GIMP, Photoshop…)
 
-![A ball recoloured live from green to purple by moving the Hue slider.](docs/img/05-recolor.png)
+You don't have to do everything inside the app — you can edit a texture in **any image program you
+like** and bring the result straight back in through the buttons:
+
+- **The quick way — REPLACE WITH PNG.** Make or export your image as a **PNG**, then in the editor
+  click **REPLACE WITH PNG…** and choose your file. The texture is replaced by your image.
+- **The round-trip way — the EXTERNAL tab.** Open the **Texture Studio**, go to the **EXTERNAL** tab,
+  click **CHOOSE PROGRAM…** once to pick your editor (Paint.NET, GIMP, Photoshop…), then
+  **OPEN IN THE PROGRAM**. Edit the image there and simply **save** it — every time you save, the
+  studio **reloads it automatically**, so your changes show up in the app right away. When you're
+  happy, click **SAVE AS MY MOD**.
+
+![The Texture Studio EXTERNAL tab: edit the texture in your own image program, and the studio reloads it each time you save.](docs/img/05-external.png)
 
 ### Read-only files (on purpose)
 
